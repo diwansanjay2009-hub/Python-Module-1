@@ -20,6 +20,7 @@ else:
   print("ODD")~~~
 
 ## Output
+~~~
 Case 1 (Even Number):
 text
 Enter a number: 14
@@ -30,5 +31,7 @@ Case 2 (Odd Number):
 text
 Enter a number: 7
 ODD
+~~~
+
 ## Result
 Thus, the Python program to check whether a given number is even or odd using if...else statements was written, executed, and the output was verified successfully.
