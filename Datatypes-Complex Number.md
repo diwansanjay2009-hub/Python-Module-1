@@ -28,11 +28,13 @@ print("Imaginary part:", complex_num.imag)
 ~~~
 
 ## Output
+~~~
 Enter the real part (integer): 4
 Enter the imaginary part (integer): -5
 Complex number: (4-5j)
 Real part: 4.0
 Imaginary part: -5.0
+~~~
 
 ## Result
 Thus, the Python program to read two integers, create a complex number, and display its real and imaginary parts has been executed and verified successfully.
